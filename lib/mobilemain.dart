@@ -158,6 +158,18 @@ class _MobileHomePage extends StatelessWidget {
                     color: Colors.black87,
                   ),
                 ),
+                const SizedBox(height: 24),
+                Wrap(
+                  spacing: 12,
+                  runSpacing: 12,
+                  children: const [
+                    SkillChip(label: 'Business'),
+                    SkillChip(label: 'Marketing'),
+                    SkillChip(label: 'Canva'),
+                    SkillChip(label: 'Desain'),
+                    SkillChip(label: 'Flutter'),
+                  ],
+                ),
               ],
             ),
           ),
@@ -558,7 +570,9 @@ class _MobileBlogPageState extends State<_MobileBlogPage> {
                         horizontal: 12,
                         vertical: 6,
                       ),
-                      color: Colors.black,
+                      decoration: BoxDecoration(
+                        color: Colors.black,
+                        borderRadius: BorderRadius.circular(8),),
                       child: const Text(
                         'Welcome to my blog',
                         style: TextStyle(
@@ -601,7 +615,9 @@ class _MobileBlogPageState extends State<_MobileBlogPage> {
                                   horizontal: 10,
                                   vertical: 4,
                                 ),
-                                color: Colors.black,
+                                decoration: BoxDecoration(
+                                  color: Colors.black,
+                                  borderRadius: BorderRadius.circular(8),),
                                 child: const Text(
                                   'Dive Deep into Flutter with Anggeli Anggreani: A Comprehensive Guide',
                                   style: TextStyle(
@@ -718,25 +734,26 @@ class _MobileAboutPage extends StatelessWidget {
                 ),
                 SizedBox(height: 16),
                 Text(
-                  "Hello! I'm Anggeli Anggreani I specialize in flutter development. "
-                      "I strive to ensure astounding performance with state of "
-                      "the art security for Android, Ios, Web, Mac, Linux and Windows",
+                  'I am a Digital Business student who is interested '
+                      'in business development, creativity, and technology. '
+                      'I enjoy learning new things and turning creative '
+                      'ideas into useful digital solutions.',
                   style: TextStyle(
-                    fontSize: 15.5,
+                    fontSize: 17,
+                    height: 1.7,
                     color: Colors.black87,
-                    height: 1.6,
                   ),
                 ),
-                SizedBox(height: 22),
+                const SizedBox(height: 24),
                 Wrap(
-                  spacing: 10,
-                  runSpacing: 10,
-                  children: [
+                  spacing: 12,
+                  runSpacing: 12,
+                  children: const [
+                    SkillChip(label: 'Business'),
+                    SkillChip(label: 'Marketing'),
+                    SkillChip(label: 'Canva'),
+                    SkillChip(label: 'Desain'),
                     SkillChip(label: 'Flutter'),
-                    SkillChip(label: 'Firebase'),
-                    SkillChip(label: 'Android'),
-                    SkillChip(label: 'IOS'),
-                    SkillChip(label: 'Windows'),
                   ],
                 ),
               ],
